@@ -1,0 +1,28 @@
+Answer key numbers (Yahoo Finance (main)). IS = in sample, NQ = next quarter, all annualized, rf = 0.
+
+Scenario 1: Long window, calm market. Lookback 252 days, 2019-01-02 to 2019-12-31; next quarter 2020-01-02 to 2020-04-01
+portfolio                   IS ret  IS vol  IS Sh |  NQ ret  NQ vol  NQ Sh  top weights
+equal weights                32.1%   11.3%   2.83 |  -70.6%   54.8%  -1.29  XOM 10%, WMT 10%, PG 10%
+max Sharpe, long only        42.8%   10.8%   3.97 |  -59.7%   63.6%  -0.94  NEE 50%, JPM 24%, AAPL 19%
+min variance, long only      27.4%    9.2%   2.98 |  -69.5%   54.5%  -1.28  NEE 32%, WMT 16%, JNJ 15%
+max Sharpe, capped 25%       42.1%   11.2%   3.77 |  -56.9%   58.8%  -0.97  NEE 25%, JPM 21%, AAPL 20%
+min variance, capped 25%     26.4%    9.2%   2.85 |  -69.5%   52.7%  -1.32  NEE 25%, WMT 19%, JNJ 17%
+stocks held (>1%): long only max Sharpe 5, capped max Sharpe 6
+
+Scenario 2: Same day, short window. Lookback 60 days, 2019-10-07 to 2019-12-31; next quarter 2020-01-02 to 2020-04-01
+portfolio                   IS ret  IS vol  IS Sh |  NQ ret  NQ vol  NQ Sh  top weights
+equal weights                43.5%    7.4%   5.87 |  -70.6%   54.8%  -1.29  XOM 10%, WMT 10%, PG 10%
+max Sharpe, long only        73.6%    9.3%   7.87 |  -68.2%   64.9%  -1.05  AAPL 34%, JPM 27%, NEE 21%
+min variance, long only      22.6%    6.3%   3.61 |  -59.3%   49.6%  -1.20  WMT 25%, KO 25%, NEE 14%
+max Sharpe, capped 25%       66.9%    8.6%   7.78 |  -65.1%   63.8%  -1.02  JPM 25%, AAPL 25%, NEE 21%
+min variance, capped 25%     22.6%    6.3%   3.61 |  -59.3%   49.6%  -1.20  WMT 25%, KO 25%, NEE 14%
+stocks held (>1%): long only max Sharpe 5, capped max Sharpe 7
+
+Scenario 3: Into a crash. Lookback 120 days, 2019-08-26 to 2020-02-14; next quarter 2020-02-18 to 2020-05-15
+portfolio                   IS ret  IS vol  IS Sh |  NQ ret  NQ vol  NQ Sh  top weights
+equal weights                41.4%    9.2%   4.50 |  -41.8%   58.6%  -0.71  XOM 10%, WMT 10%, PG 10%
+max Sharpe, long only        64.0%    9.1%   7.02 |  -38.7%   66.2%  -0.58  NEE 41%, AAPL 22%, JPM 16%
+min variance, long only      32.1%    7.4%   4.31 |  -29.6%   53.8%  -0.55  WMT 23%, NEE 22%, JNJ 18%
+max Sharpe, capped 25%       64.1%    9.6%   6.69 |  -32.9%   64.0%  -0.52  NEE 25%, AAPL 25%, JNJ 18%
+min variance, capped 25%     32.1%    7.4%   4.31 |  -29.6%   53.8%  -0.55  WMT 23%, NEE 22%, JNJ 18%
+stocks held (>1%): long only max Sharpe 5, capped max Sharpe 6
